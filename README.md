@@ -65,8 +65,6 @@
 <h3 align="center"><img src="docs/media/head_getting_started.png" width="648" alt="Getting started"></h3>
 <p align="center">Put the mod, <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a> into the mods folder of the client <strong>and the server</strong>, then right-click a station.<br><a href="https://modrinth.com/mod/kaleidoscopetavern">Kaleidoscope Tavern</a> and <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> are optional.</p>
 
-<p align="center"><a href="https://modrinth.com/mod/kc-interactive">Interactive Kitchen</a> takes over the same blocks. If you use both, turn its stations off in <code>config/kc_interactive-server.toml</code>.</p>
-
 <p align="center"><strong>Found a bug?</strong> Report it on the <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">issue page</a> with your mod list and <code>logs/latest.log</code>.<br>The change log is on <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>.</p>
 
 <p>&nbsp;</p>
@@ -90,7 +88,6 @@
 <p>화로를 뺀 모든 조리대에 레시피책이 있습니다. 검색할 수 있고, 지금 만들 수 있는 것만 볼 수도 있습니다. 옆의 작은 패가 다음에 할 일을 알려 줍니다.</p>
 <ul>
 <li>서버에도 설치해야 합니다. Diegesis와 Kaleidoscope Cookery가 꼭 필요합니다.</li>
-<li>Interactive Kitchen은 같은 블록을 씁니다. 함께 쓰려면 <code>config/kc_interactive-server.toml</code>에서 그쪽 조리대를 꺼 주세요.</li>
 <li>버그는 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">이슈 페이지</a>에 모드 목록과 <code>logs/latest.log</code>를 함께 올려 알려 주세요. 변경 내역은 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>에 있습니다.</li>
 <li>그림은 Complementary Reimagined 셰이더를 켜고 찍었습니다. 없어도 됩니다.</li>
 <li>비공식 애드온입니다. 위 모드들의 제작자와는 관계가 없습니다.</li>
