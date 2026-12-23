@@ -14,7 +14,7 @@
 
 <p align="center"><img src="docs/media/divider.png" width="834" alt=""></p>
 
-<h3 align="center"><img src="docs/media/head_chopping_board.png" width="601" alt="Chopping board"></h3>
+<h3 align="center"><img src="docs/media/head_chopping_board.png" width="604" alt="Chopping board"></h3>
 <p align="center"><img src="docs/media/chopping_board.gif" width="640" alt="Pork cut along the marked lines on the chopping board"></p>
 <p align="center"><em>Lay the food on the board and bring the knife down on the marked lines.</em></p>
 
@@ -28,7 +28,7 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h3 align="center"><img src="docs/media/head_stockpot.png" width="377" alt="Stockpot"></h3>
+<h3 align="center"><img src="docs/media/head_stockpot.png" width="376" alt="Stockpot"></h3>
 <p align="center"><img src="docs/media/stockpot.gif" width="640" alt="Borscht stirred, covered and served from the stockpot"></p>
 <p align="center"><em>Pour in the stock, drop things in and stir. Put the lid on, then dip a bowl to serve.</em></p>
 
@@ -42,7 +42,7 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h3 align="center"><img src="docs/media/head_more_stations.png" width="555" alt="More stations"></h3>
+<h3 align="center"><img src="docs/media/head_more_stations.png" width="554" alt="More stations"></h3>
 <table align="center" cellpadding="6">
 <tbody>
 <tr><th>Station</th><th>What your hands do</th></tr>
@@ -62,7 +62,7 @@
 
 <p align="center"><img src="docs/media/divider.png" width="834" alt=""></p>
 
-<h3 align="center"><img src="docs/media/head_getting_started.png" width="649" alt="Getting started"></h3>
+<h3 align="center"><img src="docs/media/head_getting_started.png" width="648" alt="Getting started"></h3>
 <p align="center">Put the mod, <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a> into the mods folder of the client <strong>and the server</strong>, then right-click a station.<br><a href="https://modrinth.com/mod/kaleidoscopetavern">Kaleidoscope Tavern</a> and <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> are optional.</p>
 
 <p align="center"><a href="https://modrinth.com/mod/kc-interactive">Interactive Kitchen</a> takes over the same blocks. If you use both, turn its stations off in <code>config/kc_interactive-server.toml</code>.</p>
@@ -70,7 +70,7 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
-<h3 align="center"><img src="docs/media/head_credits.png" width="317" alt="Credits"></h3>
+<h3 align="center"><img src="docs/media/head_credits.png" width="316" alt="Credits"></h3>
 <p align="center"><sub>Kaleidoscope Cookery and Tavern by ysbbbbbb, tartaric_acid and Azumic. <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and the Hands-On mods by Pocky.<br>Clips taken with <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>, which is not included or needed.<br>Unofficial add-on, not affiliated with the authors above. All Rights Reserved, except the models listed in LICENSE (CC BY-NC-SA 4.0).</sub></p>
 
 <p>&nbsp;</p>
