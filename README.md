@@ -67,6 +67,8 @@
 
 <p align="center"><a href="https://modrinth.com/mod/kc-interactive">Interactive Kitchen</a> takes over the same blocks. If you use both, turn its stations off in <code>config/kc_interactive-server.toml</code>.</p>
 
+<p align="center"><strong>Found a bug?</strong> Report it on the <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">issue page</a> with your mod list and <code>logs/latest.log</code>.<br>The change log is on <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>.</p>
+
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
@@ -89,6 +91,7 @@
 <ul>
 <li>서버에도 설치해야 합니다. Diegesis와 Kaleidoscope Cookery가 꼭 필요합니다.</li>
 <li>Interactive Kitchen은 같은 블록을 씁니다. 함께 쓰려면 <code>config/kc_interactive-server.toml</code>에서 그쪽 조리대를 꺼 주세요.</li>
+<li>버그는 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">이슈 페이지</a>에 모드 목록과 <code>logs/latest.log</code>를 함께 올려 알려 주세요. 변경 내역은 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>에 있습니다.</li>
 <li>그림은 Complementary Reimagined 셰이더를 켜고 찍었습니다. 없어도 됩니다.</li>
 <li>비공식 애드온입니다. 위 모드들의 제작자와는 관계가 없습니다.</li>
 </ul>
