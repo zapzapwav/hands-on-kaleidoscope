@@ -1,0 +1,22 @@
+Hands On: Kaleidoscope
+Copyright (c) 2026 zapzapwav. All Rights Reserved.
+
+EXCEPTION - models adapted from Kaleidoscope Cookery and Kaleidoscope Tavern
+
+The following model files contain shapes adapted from Kaleidoscope Cookery and
+Kaleidoscope Tavern by ysbbbbbb, tartaric_acid and Azumic. They were split into
+separate moving parts. These files, and only these files, are licensed under
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International
+(https://creativecommons.org/licenses/by-nc-sa/4.0/):
+
+  assets/handson_kaleidoscope/models/diegesis/barrel/*.json
+  assets/handson_kaleidoscope/models/diegesis/frying_pan/*.json
+  assets/handson_kaleidoscope/models/diegesis/millstone/*.json
+  assets/handson_kaleidoscope/models/diegesis/pressing_tub/*.json
+  assets/handson_kaleidoscope/models/diegesis/shaker/*.json
+  assets/handson_kaleidoscope/models/diegesis/steamer/*.json
+  assets/handson_kaleidoscope/models/diegesis/stockpot/lid.json
+  assets/handson_kaleidoscope/models/diegesis/stove/*.json
+  assets/handson_kaleidoscope/models/diegesis/teapot/*.json
+
+Notices for other projects are in THIRD_PARTY.md.
