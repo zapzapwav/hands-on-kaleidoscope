@@ -2,6 +2,8 @@
 
 <p align="center"><a href="https://neoforged.net"><img src="https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=for-the-badge" alt="Minecraft 1.21.1"></a> <a href="https://neoforged.net"><img src="https://img.shields.io/badge/NeoForge-21.1.253%2B-F16436?style=for-the-badge" alt="NeoForge 21.1.253+"></a> <a href="https://modrinth.com/mod/diegesis-api"><img src="https://img.shields.io/badge/Client%20and%20server-required-5B7FA6?style=for-the-badge" alt="Client and server required"></a> <a href="https://modrinth.com/mod/kaleidoscope-cookery"><img src="https://img.shields.io/badge/Requires-Kaleidoscope%20Cookery-2F7D5B?style=for-the-badge" alt="Requires Kaleidoscope Cookery"></a> <a href="https://modrinth.com/mod/diegesis-api"><img src="https://img.shields.io/badge/Requires-Diegesis-8A5A34?style=for-the-badge" alt="Requires Diegesis"></a></p>
 
+<p align="center">Unofficial add-on for Kaleidoscope Cookery, built on Pocky's Diegesis.</p>
+
 <p align="center"><em>Cook in <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a> and <a href="https://modrinth.com/mod/kaleidoscopetavern">Kaleidoscope Tavern</a> with your own hands.</em></p>
 
 <p align="center"><strong>Step up to a station and the camera leans in. There is no menu: you pick up the food, the knife and the lid, and use them right there.</strong></p>
