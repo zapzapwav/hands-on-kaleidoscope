@@ -44,6 +44,17 @@
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 
+<h3 align="center"><img src="docs/media/head_recipe_book.png" width="463" alt="Recipe book"></h3>
+<p align="center"><img src="docs/media/recipe_book.png" width="640" alt="The recipe book beside a stockpot, open at borscht"></p>
+<p align="center"><strong>Search</strong> for a dish by name<br>
+<strong>Filter</strong> the book down to what you can make now<br>
+<strong>Pick a recipe</strong> and its ingredients go in from your inventory<br>
+<strong>Follow the sign</strong> on the other side for the next step</p>
+<p align="center"><em>Every station except the stove has one.</em></p>
+
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
 <h3 align="center"><img src="docs/media/head_more_stations.png" width="554" alt="More stations"></h3>
 <table align="center" cellpadding="6">
 <tbody>
@@ -58,16 +69,33 @@
 </tbody>
 </table>
 
-<p align="center"><em>Every station except the stove has a recipe book with search and a filter for what you can make now.<br>A small sign beside it shows the next step.</em></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
+<h3 align="center"><img src="docs/media/head_3D_food.png" width="302" alt="3D food"></h3>
+<p align="center"><img src="https://raw.githubusercontent.com/zapzapwav/hands-on-3d-cooking/refs/heads/main/docs/media/before_after.gif" width="720" alt="The same stew cooked twice: flat icons on the left, 3D food on the right"></p>
+<p align="center"><strong>Want the food in 3D too?</strong><br>This mod changes how you cook. <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-3d-cooking">Hands-On: 3D Cooking</a> changes how the food looks.</p>
+<p align="center"><em>A separate mod. The clips above were taken without it. The pot here is from <a href="https://modrinth.com/mod/handson-letsdo">Hands-On Let's Do</a>, but Kaleidoscope food turns 3D too.</em></p>
 
 <p>&nbsp;</p>
 
 <p align="center"><img src="docs/media/divider.png" width="834" alt=""></p>
 
 <h3 align="center"><img src="docs/media/head_getting_started.png" width="648" alt="Getting started"></h3>
-<p align="center">Put the mod, <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a> into the mods folder of the client <strong>and the server</strong>, then right-click a station.<br><a href="https://modrinth.com/mod/kaleidoscopetavern">Kaleidoscope Tavern</a> and <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a> are optional.</p>
+<p><strong>Required</strong>: <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a>, <a href="https://modrinth.com/mod/kaleidoscope-cookery">Kaleidoscope Cookery</a><br>
+<strong>Optional</strong>: <a href="https://modrinth.com/mod/kaleidoscopetavern">Kaleidoscope Tavern</a>, <a href="https://modrinth.com/mod/handson-delight">Hands-On Delight</a>, <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-3d-cooking">Hands-On: 3D Cooking</a></p>
 
-<p align="center"><strong>Found a bug?</strong> Report it on the <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">issue page</a> with your mod list and <code>logs/latest.log</code>.<br>The change log is on <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>.</p>
+<p>Put them in the mods folder and right-click a station.</p>
+
+<p><strong>Does the server need it?</strong><br>Yes. Install it on both the client and the server.</p>
+
+<p><strong>Do I need Kaleidoscope Tavern?</strong><br>No. Only the shaker, the pressing tub and the barrel need it.</p>
+
+<p><strong>Can I add it to an existing world, or remove it later?</strong><br>Yes, both. It adds no blocks or items.</p>
+
+<p><strong>Is there a 1.20.1 version?</strong><br>A Forge 1.20.1 version is in development.</p>
+
+<p><strong>Found a bug?</strong> Report it on the <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">issue page</a> with your mod list and <code>logs/latest.log</code>.<br>The change log is on <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>.</p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -87,9 +115,11 @@
 <li><b>셰이커</b> (Tavern): 술을 붓고 흔들다가 초록 칸에서 놓습니다</li>
 <li><b>맷돌, 대나무 채반, 찻주전자, 찜기, 샤와르마 꼬치</b>, Tavern의 <b>술통과 압착통</b>도 됩니다</li>
 </ul>
-<p>화로를 뺀 모든 조리대에 레시피책이 있습니다. 검색할 수 있고, 지금 만들 수 있는 것만 볼 수도 있습니다. 옆의 작은 패가 다음에 할 일을 알려 줍니다.</p>
+<p><b>레시피책</b>: 화로를 뺀 모든 조리대에 있습니다. 검색할 수 있고, 지금 만들 수 있는 것만 볼 수도 있습니다. 요리를 고르면 가방에 있는 재료가 들어갑니다. 반대쪽의 작은 패가 다음에 할 일을 알려 줍니다.</p>
+<p><b>음식도 3D로 보고 싶다면</b>: 이 모드는 요리하는 방법을, <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-3d-cooking">Hands-On: 3D Cooking</a>은 음식의 모습을 바꿉니다. 따로 설치하는 모드이고, 위의 조리 장면은 이 모드 없이 찍었습니다.</p>
 <ul>
-<li>서버에도 설치해야 합니다. Diegesis와 Kaleidoscope Cookery가 꼭 필요합니다.</li>
+<li>서버에도 설치해야 합니다. Diegesis와 Kaleidoscope Cookery가 꼭 필요합니다. Kaleidoscope Tavern, Hands-On Delight, Hands-On: 3D Cooking은 선택입니다.</li>
+<li>블록이나 아이템을 추가하지 않아서 쓰던 월드에 넣어도 되고, 나중에 빼도 됩니다. Forge 1.20.1 버전은 만들고 있습니다.</li>
 <li>버그는 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">이슈 페이지</a>에 모드 목록과 <code>logs/latest.log</code>를 함께 올려 알려 주세요. 변경 내역은 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>에 있습니다.</li>
 <li>그림은 Complementary Reimagined 셰이더를 켜고 찍었습니다. 없어도 됩니다.</li>
 <li>비공식 애드온입니다. 위 모드들의 제작자와는 관계가 없습니다.</li>
