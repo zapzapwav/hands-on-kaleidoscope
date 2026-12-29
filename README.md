@@ -93,7 +93,7 @@
 
 <p><strong>Can I add it to an existing world, or remove it later?</strong><br>Yes, both. It adds no blocks or items.</p>
 
-<p><strong>Is there a 1.20.1 version?</strong><br>A Forge 1.20.1 version is in development.</p>
+<p><strong>Is there a 1.20.1 version?</strong><br>Yes, for Forge. Pick the 1.20.1 file on the <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope/files/all">Files page</a>.</p>
 
 <p><strong>Found a bug?</strong> Report it on the <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">issue page</a> with your mod list and <code>logs/latest.log</code>.<br>The change log is on <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>.</p>
 
@@ -119,7 +119,7 @@
 <p><b>음식도 3D로 보고 싶다면</b>: 이 모드는 요리하는 방법을, <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-3d-cooking">Hands-On: 3D Cooking</a>은 음식의 모습을 바꿉니다. 따로 설치하는 모드이고, 위의 조리 장면은 이 모드 없이 찍었습니다.</p>
 <ul>
 <li>서버에도 설치해야 합니다. Diegesis와 Kaleidoscope Cookery가 꼭 필요합니다. Kaleidoscope Tavern, Hands-On Delight, Hands-On: 3D Cooking은 선택입니다.</li>
-<li>블록이나 아이템을 추가하지 않아서 쓰던 월드에 넣어도 되고, 나중에 빼도 됩니다. Forge 1.20.1 버전은 만들고 있습니다.</li>
+<li>블록이나 아이템을 추가하지 않아서 쓰던 월드에 넣어도 되고, 나중에 빼도 됩니다. 마인크래프트 1.20.1은 Forge 버전이 따로 있습니다. <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope/files/all">파일 목록</a>에서 1.20.1 파일을 받으세요.</li>
 <li>버그는 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">이슈 페이지</a>에 모드 목록과 <code>logs/latest.log</code>를 함께 올려 알려 주세요. 변경 내역은 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>에 있습니다.</li>
 <li>그림은 Complementary Reimagined 셰이더를 켜고 찍었습니다. 없어도 됩니다.</li>
 <li>비공식 애드온입니다. 위 모드들의 제작자와는 관계가 없습니다.</li>
