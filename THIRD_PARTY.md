@@ -38,7 +38,7 @@ Model files adapted from these mods are listed in LICENSE. Their textures are no
 By PuffyStudios. https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-interactive-kitchen
 
 The recipe book uses an idea from Interactive Kitchen: a single page for the same dish in different amounts. The code for it is our own.
-The stockpot also shares its way of clicking: left to put things in, right to take the last one back.
+Right-clicking the stockpot takes the last ingredient back, as in Kaleidoscope Cookery itself and Interactive Kitchen.
 
 Versions 0.1.0 and 0.1.1 took more from it:
 
