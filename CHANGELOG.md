@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.1.2
+
+Several controls in 0.1.0 and 0.1.1 came from Interactive Kitchen by PuffyStudios. They are gone, and the mod now credits it.
+
+- **The millstone needs an animal now, as in Kaleidoscope Cookery.** You can no longer turn it by hand. Lay the grain, then lead an animal onto the stone. It grinds eight at a time, and the sign tells you when an animal is missing
+- Knives can no longer be sharpened on the millstone. If you left one there, click the stone to take it back
+- Frying with the shovel: press it into the food and lift to flip. Moving in circles no longer does anything. Tossing by the handle is the same as before
+- One strike of the flint lights the stove
+- No more crumbs when chopping
+- The recipe book shows one cooking time instead of a range
+
+---
+
+0.1.0 과 0.1.1 의 조작 몇 가지는 PuffyStudios 의 Interactive Kitchen 에서 가져온 것이었다. 그 조작을 없애고 출처를 적었다.
+
+- **맷돌은 이제 Kaleidoscope Cookery 처럼 동물이 있어야 돌아간다.** 손으로는 돌릴 수 없다. 곡식을 얹고 동물을 맷돌 위로 데려오면 여덟 개씩 갈린다. 동물이 없으면 안내 패가 알려 준다
+- 맷돌에서 칼을 갈 수 없다. 얹어 둔 칼이 있으면 맷돌을 눌러 꺼낸다
+- 뒤집개로 볶을 때는 재료를 눌렀다가 위로 떠 올려 뒤집는다. 원을 그려도 볶이지 않는다. 손잡이로 튕기는 것은 그대로다
+- 부싯돌을 한 번만 쳐도 화로에 불이 붙는다
+- 썰 때 부스러기가 튀지 않는다
+- 레시피책의 조리 시간을 범위 대신 하나로 보여 준다
+
 ## 0.1.1
 
 - Fixed a crash near a station with Diegesis 1.0.0-beta.34

@@ -25,7 +25,7 @@
 
 <h3 align="center"><img src="docs/media/head_frying_pan.png" width="423" alt="Frying pan"></h3>
 <p align="center"><img src="docs/media/frying_pan.gif" width="640" alt="Eggs and tomatoes tossed in an oiled frying pan"></p>
-<p align="center"><em>Oil the pan first. Toss it by the handle, or turn the food with a spatula.</em></p>
+<p align="center"><em>Oil the pan first. Toss it by the handle, or press the spatula in and lift to flip the food.</em></p>
 
 <p>&nbsp;</p>
 <p>&nbsp;</p>
@@ -59,7 +59,7 @@
 <table align="center" cellpadding="6">
 <tbody>
 <tr><th>Station</th><th>What your hands do</th></tr>
-<tr><td>Millstone</td><td>Turn it yourself, let an animal do it, or sharpen a knife on it</td></tr>
+<tr><td>Millstone</td><td>Lay the grain on the stone and lead an animal onto it. It grinds eight at a time</td></tr>
 <tr><td>Bamboo tray</td><td>Lay food out. The sun dries it, the rain soaks it</td></tr>
 <tr><td>Teapot</td><td>Brew the tea and tip the pot over each cup</td></tr>
 <tr><td>Steamer</td><td>Fill the tiers one by one and put the lid on</td></tr>
@@ -101,7 +101,7 @@
 <p>&nbsp;</p>
 
 <h3 align="center"><img src="docs/media/head_credits.png" width="316" alt="Credits"></h3>
-<p align="center"><sub>Kaleidoscope Cookery and Tavern by ysbbbbbb, tartaric_acid and Azumic. <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and the Hands-On mods by Pocky.<br>Clips taken with <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>, which is not included or needed.<br>Unofficial add-on, not affiliated with the authors above. All Rights Reserved, except the models listed in LICENSE (CC BY-NC-SA 4.0).</sub></p>
+<p align="center"><sub>Kaleidoscope Cookery and Tavern by ysbbbbbb, tartaric_acid and Azumic. <a href="https://modrinth.com/mod/diegesis-api">Diegesis</a> and the Hands-On mods by Pocky.<br>Versions 0.1.0 and 0.1.1 took several controls from <a href="https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-interactive-kitchen">Interactive Kitchen</a> by PuffyStudios. 0.1.2 removed them. The recipe book still uses its idea of one page for a dish in different amounts.<br>Clips taken with <a href="https://modrinth.com/shader/complementary-reimagined">Complementary Reimagined</a>, which is not included or needed.<br>Unofficial add-on, not affiliated with the authors above. All Rights Reserved, except the models listed in LICENSE (CC BY-NC-SA 4.0).</sub></p>
 
 <p>&nbsp;</p>
 
@@ -110,7 +110,7 @@
 <p>Kaleidoscope 조리대 앞에 서면 화면이 조리대로 다가갑니다. 메뉴 창 없이 재료와 칼과 뚜껑을 직접 집어서 요리합니다.</p>
 <ul>
 <li><b>도마</b>: 표시된 선에 칼을 내리칩니다</li>
-<li><b>프라이팬</b>: 기름부터 두르고, 손잡이로 튕기거나 뒤집개로 볶습니다</li>
+<li><b>프라이팬</b>: 기름부터 두르고, 손잡이로 튕기거나 뒤집개로 떠서 뒤집습니다</li>
 <li><b>냄비</b>: 육수를 붓고 재료를 넣어 젓습니다. 뚜껑을 덮고, 다 되면 그릇으로 떠냅니다</li>
 <li><b>셰이커</b> (Tavern): 술을 붓고 흔들다가 초록 칸에서 놓습니다</li>
 <li><b>맷돌, 대나무 채반, 찻주전자, 찜기, 샤와르마 꼬치</b>, Tavern의 <b>술통과 압착통</b>도 됩니다</li>
@@ -122,6 +122,7 @@
 <li>블록이나 아이템을 추가하지 않아서 쓰던 월드에 넣어도 되고, 나중에 빼도 됩니다. 마인크래프트 1.20.1은 Forge 버전이 따로 있습니다. <a href="https://www.curseforge.com/minecraft/mc-mods/hands-on-kaleidoscope/files/all">파일 목록</a>에서 1.20.1 파일을 받으세요.</li>
 <li>버그는 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope/issues">이슈 페이지</a>에 모드 목록과 <code>logs/latest.log</code>를 함께 올려 알려 주세요. 변경 내역은 <a href="https://github.com/zapzapwav/hands-on-kaleidoscope">GitHub</a>에 있습니다.</li>
 <li>그림은 Complementary Reimagined 셰이더를 켜고 찍었습니다. 없어도 됩니다.</li>
+<li>0.1.0과 0.1.1의 조작 일부는 PuffyStudios의 <a href="https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-interactive-kitchen">Interactive Kitchen</a>에서 가져왔습니다. 0.1.2에서 그 조작을 없앴고, 양만 다른 같은 요리를 레시피책 한 장으로 묶는 아이디어는 계속 쓰고 있습니다.</li>
 <li>비공식 애드온입니다. 위 모드들의 제작자와는 관계가 없습니다.</li>
 </ul>
 </details>

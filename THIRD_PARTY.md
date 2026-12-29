@@ -35,4 +35,14 @@ Model files adapted from these mods are listed in LICENSE. Their textures are no
 
 ## Kaleidoscope Cookery: Interactive Kitchen
 
-A few controls were designed after this mod (MIT License). None of its files are included.
+By PuffyStudios. https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-interactive-kitchen
+
+The recipe book uses an idea from Interactive Kitchen: a single page for the same dish in different amounts. The code for it is our own.
+The stockpot also shares its way of clicking: left to put things in, right to take the last one back.
+
+Versions 0.1.0 and 0.1.1 took more from it:
+
+- Controls: stirring the pan by moving the shovel in circles, turning the millstone by hand with three turns to a batch, sharpening knives on the empty stone, striking the flint three times to light the stove, crumbs when chopping, and the cooking time shown as a range
+- Small parts of adapted code: the stirring check, the chopping crumbs, the grouping of recipe pages and the knife sharpening counter
+
+Version 0.1.2 removed those controls and that code. No code or files from Interactive Kitchen are included since then.
