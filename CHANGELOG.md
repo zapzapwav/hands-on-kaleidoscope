@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.3
+
+- **The stockpot now cooks Farmer's Delight cooking pot dishes**, as it already does in Kaleidoscope Cookery without this mod. They are in the recipe book too, and each is served in its own container: hot cocoa in a glass bottle, stuffed pumpkin in a pumpkin
+- Picking several batches from the recipe book no longer comes up short when one ingredient can fill two places in the recipe
+- Tested with Diegesis 1.0.0-beta.37
+
+---
+
+- **국솥에서 Farmer's Delight 조리냄비 요리도 끓일 수 있다.** 이 모드가 없을 때의 Kaleidoscope Cookery 와 같다. 레시피책에도 나오고, 요리마다 제 용기에 담는다. 코코아는 유리병에, 속을 채운 호박은 호박에 담는다
+- 한 재료가 레시피의 두 자리에 들어갈 수 있을 때, 책에서 여러 벌을 골라도 덜 들어가지 않는다
+- Diegesis 1.0.0-beta.37 에서 시험했다
+
 ## 0.1.2
 
 Several controls in 0.1.0 and 0.1.1 came from Interactive Kitchen by PuffyStudios. They are gone, and the mod now credits it.
