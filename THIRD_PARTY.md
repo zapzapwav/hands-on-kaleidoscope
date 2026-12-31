@@ -2,7 +2,18 @@
 
 ## Hands-On Delight, Hands-On Let's Do, Diegesis
 
-Some station behaviour and badge drawing follows Hands-On Delight and Hands-On Let's Do. All three are by Pocky and licensed under the MIT License.
+This mod contains code and values adapted from Hands-On Delight and Hands-On Let's Do:
+
+- The badge beside a station: its size, colours, digits, stars and gauge
+- Ingredients floating in the stockpot, the ladle, and serving with a bowl
+- Pouring from bottles and bowls, and tipping the teapot
+- Stirring the pan
+- The knife and the cut lines on the chopping board
+- Working out which ingredients a recipe takes
+- Moving the tiers of the steamer, and the tabs of the recipe book
+- Camera, badge and book positions of several stations
+
+The mod is built on Diegesis. All three are by Pocky and licensed under the MIT License.
 
 ```
 MIT License
